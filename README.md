@@ -3,20 +3,22 @@
 # First: 👨‍💻 Android Developer Profile
 
 A self-proclaimed Senior Android Developer—zero Android knowledge included
-
-I really enjoy sitting in front of the computer every day, looking shocked as the new AI large models' benchmark scores explode like nuclear bombs.
    
-## 🚀 Featured Project
+# Second:
 
-- Let us 拭目以待,考虑中
+Android Kotlin Jetpack Compose、Three.js vite Blender FBX、Go、WinUI、harness……什么都玩一点
+# Third:
+
+中文口语不好，英语口语也不好，几年没说普通话和英语，现在都只剩会听和打字了🤷‍♀️
 
 ##  📊 GitHub Stats
 
-- None
+只有默默 commit... 希望现在是人生中赚得最少的时候
 
-###  🎯 Current Focus
+##  🎯 Current Focus
 
 - Harness developing
+- 遥遥领先3D场景构建
 
 ## 🛠️ Development Environment
 
@@ -25,21 +27,25 @@ I really enjoy sitting in front of the computer every day, looking shocked as th
 - SDK="Android SDK 36"
 - JDK="JetBrains Runtime 17"
 
-- # Hardware
+## Hardware：坚持真机实测
 - CPU="Snapdragon 8s Gen 3,865,870,820"for test
-[![My Skills](https://skillicons.dev/icons?i=java,kotlin,go,html,css,sass,javascript,github,windows,git,bash,powershell)](https://skillicons.dev)
-## 📫 Connect & Collaborate
+
+### [![My Skills](https://skillicons.dev/icons?i=java,kotlin,go,html,css,sass,javascript,github,windows,git,bash,powershell)](https://skillicons.dev)
 
 ## 🏆 Achievements
 
+- "太难了，天天踩坑"
 - "Deep understanding of Android framework",
 - "Expert in performance profiling & optimization",
 - "Proficient in modern Android development"],
 - waiting for your support
 
-## 🏛️ I prefer to document the pitfalls and mistakes encountered in history as a mobile knowledge base into the repository so that everyone can better take over and refer to it in the future.
+### 🏛️ I prefer to document the pitfalls and mistakes encountered in history as a mobile knowledge base into the repository so that everyone can better take over and refer to it in the future.
 
-### 😎 - "Thanks for visiting my profile! 🚀"……
-      - "Let's build amazing apps together!"
+## 😎 - "Thanks for visiting my repositories! 🚀"……
       - "I created him, but his abilities blew far past what I expected, shocking me like I was sitting on a nuclear bomb waiting for it to explode."
-This README is written in a code-centric style,  AI edit ,  信不信由哩😶‍🌫️。
+## 🤦‍♂️ 遇事不决，就问 AI;AI 好啊，AI得学。虽然目前也只是在看别人赚大钱……
+
+# 我的习惯：非常喜欢让 Agent 深审代码然后把文档每一步经验都扔仓库里（移动知识库bushi）
+
+## I really enjoy sitting in front of the computer every day, looking shocked as the new AI large models' benchmark scores explode like nuclear bombs.
