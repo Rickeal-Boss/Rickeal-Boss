@@ -9,7 +9,7 @@ A self-proclaimed Senior Android Developer—zero Android knowledge included
 Android Kotlin Jetpack Compose、Three.js vite Blender FBX、Go、WinUI、harness……什么都玩一点
 # Third:
 
-中文口语不好，英语口语也不好，几年没说普通话和英语，现在都只剩会听和打字了🤷‍♀️
+略显散装的中文和英文水平，不过由于中文比英文好一点点，所以~~请使用中文交流🤷‍♀️
 
 ##  📊 GitHub Stats
 
@@ -18,7 +18,6 @@ Android Kotlin Jetpack Compose、Three.js vite Blender FBX、Go、WinUI、harnes
 ##  🎯 Current Focus
 
 - Harness developing
-- 遥遥领先3D场景构建
 
 ## 🛠️ Development Environment
 
@@ -34,7 +33,7 @@ Android Kotlin Jetpack Compose、Three.js vite Blender FBX、Go、WinUI、harnes
 
 ## 🏆 Achievements
 
-- "太难了，天天踩坑"
+- "踩前人未踩之坑，汲取经验"
 - "Deep understanding of Android framework",
 - "Expert in performance profiling & optimization",
 - "Proficient in modern Android development"],
@@ -44,7 +43,7 @@ Android Kotlin Jetpack Compose、Three.js vite Blender FBX、Go、WinUI、harnes
 
 ## 😎 - "Thanks for visiting my repositories! 🚀"……
       - "I created him, but his abilities blew far past what I expected, shocking me like I was sitting on a nuclear bomb waiting for it to explode."
-## 🤦‍♂️ 遇事不决，就问 AI;AI 好啊，AI得学。虽然目前也只是在看别人赚大钱……
+## 🤦‍♂️ 遇事不决，就问 AI;AI 好啊，AI得学。当然目前也只是在观别人赚大钱……
 
 # 我的习惯：非常喜欢让 Agent 深审代码然后把文档每一步经验都扔仓库里（移动知识库bushi）
 
